@@ -1,0 +1,26 @@
+### ① 查全部（GET）— 温习昨天，现在应该能看到数据了
+GET http://localhost:8080/api/todos
+
+### ② 新增一条（POST）— 今天第一个"写"操作
+POST http://localhost:8080/api/todos
+Content-Type: application/json
+
+{
+  "title": "learn backend",
+  "done": false
+}
+
+### ③ 查一条（GET）— 验证刚加的；把路径里的 1 换成你第②步返回的 id
+GET http://localhost:8080/api/todos/1
+
+### ④ 更新（PUT）— 标记成已完成；把路径里的 1 换成实际 id
+PUT http://localhost:8080/api/todos/1
+Content-Type: application/json
+
+{
+  "title": "learn backend",
+  "done": true
+}
+
+### ⑤ 删除（DELETE）— 把路径里的 1 换成实际 id
+DELETE http://localhost:8080/api/todos/1
